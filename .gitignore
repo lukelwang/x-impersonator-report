@@ -1,0 +1,7 @@
+node_modules/
+runs/
+chrome-profile/
+chrome-cdp-profile/
+reported-cache.json
+*.log
+.DS_Store

@@ -1,0 +1,33 @@
+{
+  "name": "x-impersonator-report",
+  "version": "0.1.0",
+  "description": "Scan a target X (Twitter) handle's recent post replies for impersonator/scam accounts and auto-report, hide, or block them via the X web UI using Playwright over a user-launched Chrome (CDP).",
+  "private": false,
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "launch-chrome": "bash scripts/launch-chrome-cdp.sh",
+    "scan": "node scripts/scan-and-report.mjs",
+    "check-status": "node scripts/check-status.mjs",
+    "test": "node scripts/_test-detection.mjs"
+  },
+  "dependencies": {
+    "playwright": "^1.48.0",
+    "sharp": "^0.34.5"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lukelwang/x-impersonator-report.git"
+  },
+  "keywords": [
+    "twitter",
+    "x",
+    "impersonation",
+    "spam",
+    "playwright",
+    "moderation"
+  ]
+}
